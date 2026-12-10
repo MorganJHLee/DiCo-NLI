@@ -1,0 +1,176 @@
+instance_id,pair_id,text1_lang,text2_lang,text1,text2,reverse_pair_id,label
+dico_phrasis_0000002__en-en__original,dico_phrasis_0000002,en,en,'s shrine visit,'s war shrine visit,dico_phrasis_0000002__en-en__flipped,BACKWARD_ENTAILMENT
+dico_phrasis_0000018__en-en__original,dico_phrasis_0000018,en,en,march of anger,of all Rage rallies,dico_phrasis_0000018__en-en__flipped,BACKWARD_ENTAILMENT
+dico_phrasis_0000031__en-en__original,dico_phrasis_0000031,en,en,Brazil,Brazil crowds,dico_phrasis_0000031__en-en__flipped,BACKWARD_ENTAILMENT
+dico_phrasis_0000046__en-en__original,dico_phrasis_0000046,en,en,as CEO,as new CEO,dico_phrasis_0000046__en-en__flipped,BACKWARD_ENTAILMENT
+dico_phrasis_0000078__en-en__original,dico_phrasis_0000078,en,en,in Afghanistan,in Afghan city,dico_phrasis_0000078__en-en__flipped,BACKWARD_ENTAILMENT
+dico_phrasis_0000099__en-en__original,dico_phrasis_0000099,en,en,The dog,Three dogs,dico_phrasis_0000099__en-en__flipped,BACKWARD_ENTAILMENT
+dico_phrasis_0000120__en-en__original,dico_phrasis_0000120,en,en,a boat,A white boat,dico_phrasis_0000120__en-en__flipped,BACKWARD_ENTAILMENT
+dico_phrasis_0000145__en-en__original,dico_phrasis_0000145,en,en,Two dogs,Two brown dogs,dico_phrasis_0000145__en-en__flipped,BACKWARD_ENTAILMENT
+dico_phrasis_0000185__en-en__original,dico_phrasis_0000185,en,en,The girl,Three girls,dico_phrasis_0000185__en-en__flipped,BACKWARD_ENTAILMENT
+dico_phrasis_0000190__en-en__original,dico_phrasis_0000190,en,en,The tan and white dog,The brownish and white dogs,dico_phrasis_0000190__en-en__flipped,BACKWARD_ENTAILMENT
+dico_phrasis_0000198__en-en__original,dico_phrasis_0000198,en,en,a candy bar,a chocolate bar,dico_phrasis_0000198__en-en__flipped,BACKWARD_ENTAILMENT
+dico_phrasis_0000249__en-en__original,dico_phrasis_0000249,en,en,remembered,its first memorial,dico_phrasis_0000249__en-en__flipped,BACKWARD_ENTAILMENT
+dico_phrasis_0000262__en-en__original,dico_phrasis_0000262,en,en,Critics,of most critics,dico_phrasis_0000262__en-en__flipped,BACKWARD_ENTAILMENT
+dico_phrasis_0000329__en-en__original,dico_phrasis_0000329,en,en,Suicide bomber,Suicide bombers,dico_phrasis_0000329__en-en__flipped,BACKWARD_ENTAILMENT
+dico_phrasis_0000425__en-en__original,dico_phrasis_0000425,en,en,economy,on economy,dico_phrasis_0000425__en-en__flipped,BACKWARD_ENTAILMENT
+dico_phrasis_0000447__en-en__original,dico_phrasis_0000447,en,en,Two people,four people,dico_phrasis_0000447__en-en__flipped,BACKWARD_ENTAILMENT
+dico_phrasis_0000449__en-en__original,dico_phrasis_0000449,en,en,A black vehicle,A black car,dico_phrasis_0000449__en-en__flipped,BACKWARD_ENTAILMENT
+dico_phrasis_0000452__en-en__original,dico_phrasis_0000452,en,en,A brownish and white dog,A small orange and white dog,dico_phrasis_0000452__en-en__flipped,BACKWARD_ENTAILMENT
+dico_phrasis_0000487__en-en__original,dico_phrasis_0000487,en,en,on the branch,on branches,dico_phrasis_0000487__en-en__flipped,BACKWARD_ENTAILMENT
+dico_phrasis_0000499__en-en__original,dico_phrasis_0000499,en,en,inside and black and white furry enclosure,"inside a cow-schemed , fur-covered dome",dico_phrasis_0000499__en-en__flipped,BACKWARD_ENTAILMENT
+dico_phrasis_0000516__en-en__original,dico_phrasis_0000516,en,en,A red bird,A small red and gray bird,dico_phrasis_0000516__en-en__flipped,BACKWARD_ENTAILMENT
+dico_phrasis_0000540__en-en__original,dico_phrasis_0000540,en,en,in hay,in a pen with hay,dico_phrasis_0000540__en-en__flipped,BACKWARD_ENTAILMENT
+dico_phrasis_0000561__en-en__original,dico_phrasis_0000561,en,en,A white animal,A white dog,dico_phrasis_0000561__en-en__flipped,BACKWARD_ENTAILMENT
+dico_phrasis_0000602__en-en__original,dico_phrasis_0000602,en,en,The black and white cat,"A gray , black , and white cat",dico_phrasis_0000602__en-en__flipped,BACKWARD_ENTAILMENT
+dico_phrasis_0000623__en-en__original,dico_phrasis_0000623,en,en,a baby,with newborn baby,dico_phrasis_0000623__en-en__flipped,BACKWARD_ENTAILMENT
+dico_phrasis_0000731__en-en__original,dico_phrasis_0000731,en,en,in the pool,inside a swimming pool,dico_phrasis_0000731__en-en__flipped,EQUIVALENCE
+dico_phrasis_0000788__en-en__original,dico_phrasis_0000788,en,en,inverted,upside-down,dico_phrasis_0000788__en-en__flipped,EQUIVALENCE
+dico_phrasis_0000801__en-en__original,dico_phrasis_0000801,en,en,in the direction of the shoreline,towards the shore,dico_phrasis_0000801__en-en__flipped,EQUIVALENCE
+dico_phrasis_0000808__en-en__original,dico_phrasis_0000808,en,en,the dog of the beagle breed,A beagle,dico_phrasis_0000808__en-en__flipped,EQUIVALENCE
+dico_phrasis_0000811__en-en__original,dico_phrasis_0000811,en,en,at a shoreline,on a beach,dico_phrasis_0000811__en-en__flipped,EQUIVALENCE
+dico_phrasis_0000817__en-en__original,dico_phrasis_0000817,en,en,on a rocky seashore,on rocks next to water,dico_phrasis_0000817__en-en__flipped,EQUIVALENCE
+dico_phrasis_0000842__en-en__original,dico_phrasis_0000842,en,en,bounces,is bouncing,dico_phrasis_0000842__en-en__flipped,EQUIVALENCE
+dico_phrasis_0000845__en-en__original,dico_phrasis_0000845,en,en,on a swing,seated upon a swing,dico_phrasis_0000845__en-en__flipped,EQUIVALENCE
+dico_phrasis_0000876__en-en__original,dico_phrasis_0000876,en,en,2 French Journalists,Two French journalists,dico_phrasis_0000876__en-en__flipped,EQUIVALENCE
+dico_phrasis_0000943__en-en__original,dico_phrasis_0000943,en,en,zipping up,to slide up,dico_phrasis_0000943__en-en__flipped,EQUIVALENCE
+dico_phrasis_0000952__en-en__original,dico_phrasis_0000952,en,en,as rupee collapse,as rupee crisis,dico_phrasis_0000952__en-en__flipped,EQUIVALENCE
+dico_phrasis_0000954__en-en__original,dico_phrasis_0000954,en,en,martial arts clubs,Martial Arts Schools,dico_phrasis_0000954__en-en__flipped,EQUIVALENCE
+dico_phrasis_0001005__en-en__original,dico_phrasis_0001005,en,en,Calif man,a man from California,dico_phrasis_0001005__en-en__flipped,EQUIVALENCE
+dico_phrasis_0001047__en-en__original,dico_phrasis_0001047,en,en,Facebook earnings,Facebook profits,dico_phrasis_0001047__en-en__flipped,EQUIVALENCE
+dico_phrasis_0001062__en-en__original,dico_phrasis_0001062,en,en,since Rowhani election,since Rohani election,dico_phrasis_0001062__en-en__flipped,EQUIVALENCE
+dico_phrasis_0001080__en-en__original,dico_phrasis_0001080,en,en,weapons that use toxic chemicals,'s chemical weapons,dico_phrasis_0001080__en-en__flipped,EQUIVALENCE
+dico_phrasis_0001129__en-en__original,dico_phrasis_0001129,en,en,a male child,A boy,dico_phrasis_0001129__en-en__flipped,EQUIVALENCE
+dico_phrasis_0001131__en-en__original,dico_phrasis_0001131,en,en,their tires,the tires belonging to them,dico_phrasis_0001131__en-en__flipped,EQUIVALENCE
+dico_phrasis_0001143__en-en__original,dico_phrasis_0001143,en,en,The black dog,the canine with black fur,dico_phrasis_0001143__en-en__flipped,EQUIVALENCE
+dico_phrasis_0001150__en-en__original,dico_phrasis_0001150,en,en,at a messy table,beside a cluttered table,dico_phrasis_0001150__en-en__flipped,EQUIVALENCE
+dico_phrasis_0001167__en-en__original,dico_phrasis_0001167,en,en,a feline with black-and-white fur,Black and white cat,dico_phrasis_0001167__en-en__flipped,EQUIVALENCE
+dico_phrasis_0001216__en-en__original,dico_phrasis_0001216,en,en,the view from behind,The rear view,dico_phrasis_0001216__en-en__flipped,EQUIVALENCE
+dico_phrasis_0001218__en-en__original,dico_phrasis_0001218,en,en,on the water,resting at the water's surface,dico_phrasis_0001218__en-en__flipped,EQUIVALENCE
+dico_phrasis_0001300__en-en__original,dico_phrasis_0001300,en,en,laying,is lying,dico_phrasis_0001300__en-en__flipped,EQUIVALENCE
+dico_phrasis_0001306__en-en__original,dico_phrasis_0001306,en,en,accompanied by both of its remote-control units,with two remote controls,dico_phrasis_0001306__en-en__flipped,EQUIVALENCE
+dico_phrasis_0001352__en-en__original,dico_phrasis_0001352,en,en,to US East Coast,to East Coast,dico_phrasis_0001352__en-en__flipped,FORWARD_ENTAILMENT
+dico_phrasis_0001378__en-en__original,dico_phrasis_0001378,en,en,Berlusconi party ministers,Berlusconi ministers,dico_phrasis_0001378__en-en__flipped,FORWARD_ENTAILMENT
+dico_phrasis_0001386__en-en__original,dico_phrasis_0001386,en,en,7 Palestinians,Palestinian,dico_phrasis_0001386__en-en__flipped,FORWARD_ENTAILMENT
+dico_phrasis_0001398__en-en__original,dico_phrasis_0001398,en,en,2 Palestinian Militants,Palestinian militant,dico_phrasis_0001398__en-en__flipped,FORWARD_ENTAILMENT
+dico_phrasis_0001413__en-en__original,dico_phrasis_0001413,en,en,In Egyptian Protests,Protests,dico_phrasis_0001413__en-en__flipped,FORWARD_ENTAILMENT
+dico_phrasis_0001423__en-en__original,dico_phrasis_0001423,en,en,Nigerian police,Nigeria,dico_phrasis_0001423__en-en__flipped,FORWARD_ENTAILMENT
+dico_phrasis_0001437__en-en__original,dico_phrasis_0001437,en,en,Two young girls,two girls,dico_phrasis_0001437__en-en__flipped,FORWARD_ENTAILMENT
+dico_phrasis_0001479__en-en__original,dico_phrasis_0001479,en,en,A brown dog,Dog,dico_phrasis_0001479__en-en__flipped,FORWARD_ENTAILMENT
+dico_phrasis_0001491__en-en__original,dico_phrasis_0001491,en,en,in tall grass,in the grass,dico_phrasis_0001491__en-en__flipped,FORWARD_ENTAILMENT
+dico_phrasis_0001525__en-en__original,dico_phrasis_0001525,en,en,through the grass,in the grass,dico_phrasis_0001525__en-en__flipped,FORWARD_ENTAILMENT
+dico_phrasis_0001562__en-en__original,dico_phrasis_0001562,en,en,in collapsed Japan tunnel,from Japan tunnel,dico_phrasis_0001562__en-en__flipped,FORWARD_ENTAILMENT
+dico_phrasis_0001583__en-en__original,dico_phrasis_0001583,en,en,on chemical weapons,'s chemical weapons,dico_phrasis_0001583__en-en__flipped,FORWARD_ENTAILMENT
+dico_phrasis_0001629__en-en__original,dico_phrasis_0001629,en,en,into strategic rebelheld town,on rebel-held town,dico_phrasis_0001629__en-en__flipped,FORWARD_ENTAILMENT
+dico_phrasis_0001645__en-en__original,dico_phrasis_0001645,en,en,in hospital,hospital,dico_phrasis_0001645__en-en__flipped,FORWARD_ENTAILMENT
+dico_phrasis_0001656__en-en__original,dico_phrasis_0001656,en,en,Texas hospital,hospital,dico_phrasis_0001656__en-en__flipped,FORWARD_ENTAILMENT
+dico_phrasis_0001659__en-en__original,dico_phrasis_0001659,en,en,$ 30 billion oil link,$ 25bn oil link,dico_phrasis_0001659__en-en__flipped,FORWARD_ENTAILMENT
+dico_phrasis_0001663__en-en__original,dico_phrasis_0001663,en,en,for Syrian Chemical Weapons Transport,Syria Chemical Weapons,dico_phrasis_0001663__en-en__flipped,FORWARD_ENTAILMENT
+dico_phrasis_0001667__en-en__original,dico_phrasis_0001667,en,en,ABVP protesters,Protesters,dico_phrasis_0001667__en-en__flipped,FORWARD_ENTAILMENT
+dico_phrasis_0001691__en-en__original,dico_phrasis_0001691,en,en,US stocks,Stocks,dico_phrasis_0001691__en-en__flipped,FORWARD_ENTAILMENT
+dico_phrasis_0001714__en-en__original,dico_phrasis_0001714,en,en,Moscow meeting,meeting,dico_phrasis_0001714__en-en__flipped,FORWARD_ENTAILMENT
+dico_phrasis_0001778__en-en__original,dico_phrasis_0001778,en,en,A red train,The train,dico_phrasis_0001778__en-en__flipped,FORWARD_ENTAILMENT
+dico_phrasis_0001794__en-en__original,dico_phrasis_0001794,en,en,at barn animals,a sheep,dico_phrasis_0001794__en-en__flipped,FORWARD_ENTAILMENT
+dico_phrasis_0001801__en-en__original,dico_phrasis_0001801,en,en,A large cruise ship,A cruise ship,dico_phrasis_0001801__en-en__flipped,FORWARD_ENTAILMENT
+dico_phrasis_0001846__en-en__original,dico_phrasis_0001846,en,en,in front of steps of ruins,in front of ruins,dico_phrasis_0001846__en-en__flipped,FORWARD_ENTAILMENT
+dico_phrasis_0001856__en-en__original,dico_phrasis_0001856,en,en,on the grass,on the ground,dico_phrasis_0001856__en-en__flipped,FORWARD_ENTAILMENT
+dico_phrasis_0002003__en-en__original,dico_phrasis_0002003,en,en,Bangladesh collapse search,Bangladesh collapse deaths,,NEGATIVE_OTHER
+dico_phrasis_0002071__en-en__original,dico_phrasis_0002071,en,en,on an orange wand,from an orange bubble hoop,,NEGATIVE_OTHER
+dico_phrasis_0002104__en-en__original,dico_phrasis_0002104,en,en,A blonde dog,A little blonde girl,,NEGATIVE_OTHER
+dico_phrasis_0002141__en-en__original,dico_phrasis_0002141,en,en,in a sunlit forest,on a beach,,NEGATIVE_OTHER
+dico_phrasis_0002152__en-en__original,dico_phrasis_0002152,en,en,Afghans,Afghan District Governor,,NEGATIVE_OTHER
+dico_phrasis_0002181__en-en__original,dico_phrasis_0002181,en,en,`` political '' changes,proposed cuts,,NEGATIVE_OTHER
+dico_phrasis_0002492__en-en__original,dico_phrasis_0002492,en,en,Super typhoon,Most powerful typhoon,,NEGATIVE_OTHER
+dico_phrasis_0002510__en-en__original,dico_phrasis_0002510,en,en,as Manager,Ferguson,,NEGATIVE_OTHER
+dico_phrasis_0002560__en-en__original,dico_phrasis_0002560,en,en,Two young children,Two small children,,NEGATIVE_OTHER
+dico_phrasis_0002567__en-en__original,dico_phrasis_0002567,en,en,shaving,is carving,,NEGATIVE_OTHER
+dico_phrasis_0002597__en-en__original,dico_phrasis_0002597,en,en,on a red play structure,on a red jungle gym,,NEGATIVE_OTHER
+dico_phrasis_0002599__en-en__original,dico_phrasis_0002599,en,en,in the waves,on a medium wave,,NEGATIVE_OTHER
+dico_phrasis_0002616__en-en__original,dico_phrasis_0002616,en,en,onto another,to another,,NEGATIVE_OTHER
+dico_phrasis_0002792__en-en__original,dico_phrasis_0002792,en,en,2 Turkish unions,Unions,,NEGATIVE_OTHER
+dico_phrasis_0002898__en-en__original,dico_phrasis_0002898,en,en,may be trapped,trapped,,NEGATIVE_OTHER
+dico_phrasis_0002943__en-en__original,dico_phrasis_0002943,en,en,in first talks,first nuclear talks,,NEGATIVE_OTHER
+dico_phrasis_0002952__en-en__original,dico_phrasis_0002952,en,en,Al Qaeda Hostages,for hostages,,NEGATIVE_OTHER
+dico_phrasis_0002959__en-en__original,dico_phrasis_0002959,en,en,at Tian ` anmen,At Tiananmen Square,,NEGATIVE_OTHER
+dico_phrasis_0003096__en-en__original,dico_phrasis_0003096,en,en,A close-up view,A side view,,NEGATIVE_OTHER
+dico_phrasis_0003136__en-en__original,dico_phrasis_0003136,en,en,near a model building,infant of an ornate building,,NEGATIVE_OTHER
+dico_phrasis_0003200__en-en__original,dico_phrasis_0003200,en,en,in a top hat,with a top hat,,NEGATIVE_OTHER
+dico_phrasis_0003245__en-en__original,dico_phrasis_0003245,en,en,into the camera,at the camera,,NEGATIVE_OTHER
+dico_phrasis_0003251__en-en__original,dico_phrasis_0003251,en,en,"with candles , wine , and a teapot","with candles , wine , and a purple plastic bowl",,NEGATIVE_OTHER
+dico_phrasis_0003267__en-en__original,dico_phrasis_0003267,en,en,near water and a big ship,with water and a barge,,NEGATIVE_OTHER
+dico_phrasis_0003283__en-en__original,dico_phrasis_0003283,en,en,A close-up view,Close up,,NEGATIVE_OTHER
+dico_phrasis_0000002__en-en__flipped,dico_phrasis_0000002,en,en,'s war shrine visit,'s shrine visit,dico_phrasis_0000002__en-en__original,FORWARD_ENTAILMENT
+dico_phrasis_0000018__en-en__flipped,dico_phrasis_0000018,en,en,of all Rage rallies,march of anger,dico_phrasis_0000018__en-en__original,FORWARD_ENTAILMENT
+dico_phrasis_0000031__en-en__flipped,dico_phrasis_0000031,en,en,Brazil crowds,Brazil,dico_phrasis_0000031__en-en__original,FORWARD_ENTAILMENT
+dico_phrasis_0000046__en-en__flipped,dico_phrasis_0000046,en,en,as new CEO,as CEO,dico_phrasis_0000046__en-en__original,FORWARD_ENTAILMENT
+dico_phrasis_0000078__en-en__flipped,dico_phrasis_0000078,en,en,in Afghan city,in Afghanistan,dico_phrasis_0000078__en-en__original,FORWARD_ENTAILMENT
+dico_phrasis_0000099__en-en__flipped,dico_phrasis_0000099,en,en,Three dogs,The dog,dico_phrasis_0000099__en-en__original,FORWARD_ENTAILMENT
+dico_phrasis_0000120__en-en__flipped,dico_phrasis_0000120,en,en,A white boat,a boat,dico_phrasis_0000120__en-en__original,FORWARD_ENTAILMENT
+dico_phrasis_0000145__en-en__flipped,dico_phrasis_0000145,en,en,Two brown dogs,Two dogs,dico_phrasis_0000145__en-en__original,FORWARD_ENTAILMENT
+dico_phrasis_0000185__en-en__flipped,dico_phrasis_0000185,en,en,Three girls,The girl,dico_phrasis_0000185__en-en__original,FORWARD_ENTAILMENT
+dico_phrasis_0000190__en-en__flipped,dico_phrasis_0000190,en,en,The brownish and white dogs,The tan and white dog,dico_phrasis_0000190__en-en__original,FORWARD_ENTAILMENT
+dico_phrasis_0000198__en-en__flipped,dico_phrasis_0000198,en,en,a chocolate bar,a candy bar,dico_phrasis_0000198__en-en__original,FORWARD_ENTAILMENT
+dico_phrasis_0000249__en-en__flipped,dico_phrasis_0000249,en,en,its first memorial,remembered,dico_phrasis_0000249__en-en__original,FORWARD_ENTAILMENT
+dico_phrasis_0000262__en-en__flipped,dico_phrasis_0000262,en,en,of most critics,Critics,dico_phrasis_0000262__en-en__original,FORWARD_ENTAILMENT
+dico_phrasis_0000329__en-en__flipped,dico_phrasis_0000329,en,en,Suicide bombers,Suicide bomber,dico_phrasis_0000329__en-en__original,FORWARD_ENTAILMENT
+dico_phrasis_0000425__en-en__flipped,dico_phrasis_0000425,en,en,on economy,economy,dico_phrasis_0000425__en-en__original,FORWARD_ENTAILMENT
+dico_phrasis_0000447__en-en__flipped,dico_phrasis_0000447,en,en,four people,Two people,dico_phrasis_0000447__en-en__original,FORWARD_ENTAILMENT
+dico_phrasis_0000449__en-en__flipped,dico_phrasis_0000449,en,en,A black car,A black vehicle,dico_phrasis_0000449__en-en__original,FORWARD_ENTAILMENT
+dico_phrasis_0000452__en-en__flipped,dico_phrasis_0000452,en,en,A small orange and white dog,A brownish and white dog,dico_phrasis_0000452__en-en__original,FORWARD_ENTAILMENT
+dico_phrasis_0000487__en-en__flipped,dico_phrasis_0000487,en,en,on branches,on the branch,dico_phrasis_0000487__en-en__original,FORWARD_ENTAILMENT
+dico_phrasis_0000499__en-en__flipped,dico_phrasis_0000499,en,en,"inside a cow-schemed , fur-covered dome",inside and black and white furry enclosure,dico_phrasis_0000499__en-en__original,FORWARD_ENTAILMENT
+dico_phrasis_0000516__en-en__flipped,dico_phrasis_0000516,en,en,A small red and gray bird,A red bird,dico_phrasis_0000516__en-en__original,FORWARD_ENTAILMENT
+dico_phrasis_0000540__en-en__flipped,dico_phrasis_0000540,en,en,in a pen with hay,in hay,dico_phrasis_0000540__en-en__original,FORWARD_ENTAILMENT
+dico_phrasis_0000561__en-en__flipped,dico_phrasis_0000561,en,en,A white dog,A white animal,dico_phrasis_0000561__en-en__original,FORWARD_ENTAILMENT
+dico_phrasis_0000602__en-en__flipped,dico_phrasis_0000602,en,en,"A gray , black , and white cat",The black and white cat,dico_phrasis_0000602__en-en__original,FORWARD_ENTAILMENT
+dico_phrasis_0000623__en-en__flipped,dico_phrasis_0000623,en,en,with newborn baby,a baby,dico_phrasis_0000623__en-en__original,FORWARD_ENTAILMENT
+dico_phrasis_0000731__en-en__flipped,dico_phrasis_0000731,en,en,inside a swimming pool,in the pool,dico_phrasis_0000731__en-en__original,EQUIVALENCE
+dico_phrasis_0000788__en-en__flipped,dico_phrasis_0000788,en,en,upside-down,inverted,dico_phrasis_0000788__en-en__original,EQUIVALENCE
+dico_phrasis_0000801__en-en__flipped,dico_phrasis_0000801,en,en,towards the shore,in the direction of the shoreline,dico_phrasis_0000801__en-en__original,EQUIVALENCE
+dico_phrasis_0000808__en-en__flipped,dico_phrasis_0000808,en,en,A beagle,the dog of the beagle breed,dico_phrasis_0000808__en-en__original,EQUIVALENCE
+dico_phrasis_0000811__en-en__flipped,dico_phrasis_0000811,en,en,on a beach,at a shoreline,dico_phrasis_0000811__en-en__original,EQUIVALENCE
+dico_phrasis_0000817__en-en__flipped,dico_phrasis_0000817,en,en,on rocks next to water,on a rocky seashore,dico_phrasis_0000817__en-en__original,EQUIVALENCE
+dico_phrasis_0000842__en-en__flipped,dico_phrasis_0000842,en,en,is bouncing,bounces,dico_phrasis_0000842__en-en__original,EQUIVALENCE
+dico_phrasis_0000845__en-en__flipped,dico_phrasis_0000845,en,en,seated upon a swing,on a swing,dico_phrasis_0000845__en-en__original,EQUIVALENCE
+dico_phrasis_0000876__en-en__flipped,dico_phrasis_0000876,en,en,Two French journalists,2 French Journalists,dico_phrasis_0000876__en-en__original,EQUIVALENCE
+dico_phrasis_0000943__en-en__flipped,dico_phrasis_0000943,en,en,to slide up,zipping up,dico_phrasis_0000943__en-en__original,EQUIVALENCE
+dico_phrasis_0000952__en-en__flipped,dico_phrasis_0000952,en,en,as rupee crisis,as rupee collapse,dico_phrasis_0000952__en-en__original,EQUIVALENCE
+dico_phrasis_0000954__en-en__flipped,dico_phrasis_0000954,en,en,Martial Arts Schools,martial arts clubs,dico_phrasis_0000954__en-en__original,EQUIVALENCE
+dico_phrasis_0001005__en-en__flipped,dico_phrasis_0001005,en,en,a man from California,Calif man,dico_phrasis_0001005__en-en__original,EQUIVALENCE
+dico_phrasis_0001047__en-en__flipped,dico_phrasis_0001047,en,en,Facebook profits,Facebook earnings,dico_phrasis_0001047__en-en__original,EQUIVALENCE
+dico_phrasis_0001062__en-en__flipped,dico_phrasis_0001062,en,en,since Rohani election,since Rowhani election,dico_phrasis_0001062__en-en__original,EQUIVALENCE
+dico_phrasis_0001080__en-en__flipped,dico_phrasis_0001080,en,en,'s chemical weapons,weapons that use toxic chemicals,dico_phrasis_0001080__en-en__original,EQUIVALENCE
+dico_phrasis_0001129__en-en__flipped,dico_phrasis_0001129,en,en,A boy,a male child,dico_phrasis_0001129__en-en__original,EQUIVALENCE
+dico_phrasis_0001131__en-en__flipped,dico_phrasis_0001131,en,en,the tires belonging to them,their tires,dico_phrasis_0001131__en-en__original,EQUIVALENCE
+dico_phrasis_0001143__en-en__flipped,dico_phrasis_0001143,en,en,the canine with black fur,The black dog,dico_phrasis_0001143__en-en__original,EQUIVALENCE
+dico_phrasis_0001150__en-en__flipped,dico_phrasis_0001150,en,en,beside a cluttered table,at a messy table,dico_phrasis_0001150__en-en__original,EQUIVALENCE
+dico_phrasis_0001167__en-en__flipped,dico_phrasis_0001167,en,en,Black and white cat,a feline with black-and-white fur,dico_phrasis_0001167__en-en__original,EQUIVALENCE
+dico_phrasis_0001216__en-en__flipped,dico_phrasis_0001216,en,en,The rear view,the view from behind,dico_phrasis_0001216__en-en__original,EQUIVALENCE
+dico_phrasis_0001218__en-en__flipped,dico_phrasis_0001218,en,en,resting at the water's surface,on the water,dico_phrasis_0001218__en-en__original,EQUIVALENCE
+dico_phrasis_0001300__en-en__flipped,dico_phrasis_0001300,en,en,is lying,laying,dico_phrasis_0001300__en-en__original,EQUIVALENCE
+dico_phrasis_0001306__en-en__flipped,dico_phrasis_0001306,en,en,with two remote controls,accompanied by both of its remote-control units,dico_phrasis_0001306__en-en__original,EQUIVALENCE
+dico_phrasis_0001352__en-en__flipped,dico_phrasis_0001352,en,en,to East Coast,to US East Coast,dico_phrasis_0001352__en-en__original,BACKWARD_ENTAILMENT
+dico_phrasis_0001378__en-en__flipped,dico_phrasis_0001378,en,en,Berlusconi ministers,Berlusconi party ministers,dico_phrasis_0001378__en-en__original,BACKWARD_ENTAILMENT
+dico_phrasis_0001386__en-en__flipped,dico_phrasis_0001386,en,en,Palestinian,7 Palestinians,dico_phrasis_0001386__en-en__original,BACKWARD_ENTAILMENT
+dico_phrasis_0001398__en-en__flipped,dico_phrasis_0001398,en,en,Palestinian militant,2 Palestinian Militants,dico_phrasis_0001398__en-en__original,BACKWARD_ENTAILMENT
+dico_phrasis_0001413__en-en__flipped,dico_phrasis_0001413,en,en,Protests,In Egyptian Protests,dico_phrasis_0001413__en-en__original,BACKWARD_ENTAILMENT
+dico_phrasis_0001423__en-en__flipped,dico_phrasis_0001423,en,en,Nigeria,Nigerian police,dico_phrasis_0001423__en-en__original,BACKWARD_ENTAILMENT
+dico_phrasis_0001437__en-en__flipped,dico_phrasis_0001437,en,en,two girls,Two young girls,dico_phrasis_0001437__en-en__original,BACKWARD_ENTAILMENT
+dico_phrasis_0001479__en-en__flipped,dico_phrasis_0001479,en,en,Dog,A brown dog,dico_phrasis_0001479__en-en__original,BACKWARD_ENTAILMENT
+dico_phrasis_0001491__en-en__flipped,dico_phrasis_0001491,en,en,in the grass,in tall grass,dico_phrasis_0001491__en-en__original,BACKWARD_ENTAILMENT
+dico_phrasis_0001525__en-en__flipped,dico_phrasis_0001525,en,en,in the grass,through the grass,dico_phrasis_0001525__en-en__original,BACKWARD_ENTAILMENT
+dico_phrasis_0001562__en-en__flipped,dico_phrasis_0001562,en,en,from Japan tunnel,in collapsed Japan tunnel,dico_phrasis_0001562__en-en__original,BACKWARD_ENTAILMENT
+dico_phrasis_0001583__en-en__flipped,dico_phrasis_0001583,en,en,'s chemical weapons,on chemical weapons,dico_phrasis_0001583__en-en__original,BACKWARD_ENTAILMENT
+dico_phrasis_0001629__en-en__flipped,dico_phrasis_0001629,en,en,on rebel-held town,into strategic rebelheld town,dico_phrasis_0001629__en-en__original,BACKWARD_ENTAILMENT
+dico_phrasis_0001645__en-en__flipped,dico_phrasis_0001645,en,en,hospital,in hospital,dico_phrasis_0001645__en-en__original,BACKWARD_ENTAILMENT
+dico_phrasis_0001656__en-en__flipped,dico_phrasis_0001656,en,en,hospital,Texas hospital,dico_phrasis_0001656__en-en__original,BACKWARD_ENTAILMENT
+dico_phrasis_0001659__en-en__flipped,dico_phrasis_0001659,en,en,$ 25bn oil link,$ 30 billion oil link,dico_phrasis_0001659__en-en__original,BACKWARD_ENTAILMENT
+dico_phrasis_0001663__en-en__flipped,dico_phrasis_0001663,en,en,Syria Chemical Weapons,for Syrian Chemical Weapons Transport,dico_phrasis_0001663__en-en__original,BACKWARD_ENTAILMENT
+dico_phrasis_0001667__en-en__flipped,dico_phrasis_0001667,en,en,Protesters,ABVP protesters,dico_phrasis_0001667__en-en__original,BACKWARD_ENTAILMENT
+dico_phrasis_0001691__en-en__flipped,dico_phrasis_0001691,en,en,Stocks,US stocks,dico_phrasis_0001691__en-en__original,BACKWARD_ENTAILMENT
+dico_phrasis_0001714__en-en__flipped,dico_phrasis_0001714,en,en,meeting,Moscow meeting,dico_phrasis_0001714__en-en__original,BACKWARD_ENTAILMENT
+dico_phrasis_0001778__en-en__flipped,dico_phrasis_0001778,en,en,The train,A red train,dico_phrasis_0001778__en-en__original,BACKWARD_ENTAILMENT
+dico_phrasis_0001794__en-en__flipped,dico_phrasis_0001794,en,en,a sheep,at barn animals,dico_phrasis_0001794__en-en__original,BACKWARD_ENTAILMENT
+dico_phrasis_0001801__en-en__flipped,dico_phrasis_0001801,en,en,A cruise ship,A large cruise ship,dico_phrasis_0001801__en-en__original,BACKWARD_ENTAILMENT
+dico_phrasis_0001846__en-en__flipped,dico_phrasis_0001846,en,en,in front of ruins,in front of steps of ruins,dico_phrasis_0001846__en-en__original,BACKWARD_ENTAILMENT
+dico_phrasis_0001856__en-en__flipped,dico_phrasis_0001856,en,en,on the ground,on the grass,dico_phrasis_0001856__en-en__original,BACKWARD_ENTAILMENT
