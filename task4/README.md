@@ -42,4 +42,5 @@ These scores describe the selected English development examples and their partic
 
 ## AI assistance
 
-Chuangqi supplied Chinese sentences or scenarios for 23 phrase pairs. Codex translated or adapted those into English and drafted the examples for groups 5, 20, 23, 26, 27, 29 and 30 at Chuangqi's request. Codex also set up the table and scoring script, ran the model, and prepared this results summary.
+I(Chuangqi) supplied Chinese sentences or scenarios for 30 phrase pairs and also set up the table and scoring script, ran the model, and prepared this results summary. Codex translated or adapted those into English and explained the question and task.
+
