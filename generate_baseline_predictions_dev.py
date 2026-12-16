@@ -1,32 +1,34 @@
 import csv
+from functools import partial
 from pathlib import Path
 
-from word_deletion import predict as predict_word_deletion
-from wordnet_transitive_closure_hypernymy import predict as predict_hypernym_closure
+from baselines import combined, hypernym_closure, word_deletion
 
 
 def main():
     project_dir = Path(__file__).resolve().parent
     dev_path = project_dir / "final_data/dev/dico_nli_dev_track1_participant_labeled.csv"
+    output_dir = project_dir / "experiment_data" / "baselines"
+    output_dir.mkdir(parents=True, exist_ok=True)
 
-    word_deletion_predictions = []
-    hypernym_closure_predictions = []
     with dev_path.open(encoding="utf-8", newline="") as source:
-        for row in csv.DictReader(source):
-            instance_id = row["instance_id"]
-            premise, hypothesis = row["text1"], row["text2"]
-            word_deletion_predictions.append(
-                (instance_id, predict_word_deletion(premise, hypothesis))
-            )
-            hypernym_closure_predictions.append(
-                (instance_id, predict_hypernym_closure(premise, hypothesis))
-            )
+        rows = list(csv.DictReader(source))
 
-    for filename, predictions in (
-        ("word_deletion_dev.csv", word_deletion_predictions),
-        ("hypernym_closure_dev.csv", hypernym_closure_predictions),
+    for filename, predict in (
+        ("word_deletion_dev.csv", word_deletion.predict),
+        ("hypernym_closure_dev.csv", hypernym_closure.predict),
+        ("combined_dev.csv", partial(combined.predict, stage="original")),
+        ("combined_synonyms_dev.csv", partial(combined.predict, stage="synonyms")),
+        ("combined_plurals_dev.csv", partial(combined.predict, stage="plurals")),
+        ("combined_multiword_dev.csv", partial(combined.predict, stage="multiword")),
+        ("combined_articles_dev.csv", partial(combined.predict, stage="articles")),
+        ("combined_verbs_dev.csv", partial(combined.predict, stage="verbs")),
+        ("combined_progressive_dev.csv", partial(combined.predict, stage="progressive")),
+        ("combined_coordination_dev.csv", partial(combined.predict, stage="coordination")),
+        ("combined_counts_dev.csv", partial(combined.predict, stage="counts")),
     ):
-        output_path = project_dir / filename
+        predictions = [(row["instance_id"], predict(row["text1"], row["text2"])) for row in rows]
+        output_path = output_dir / filename
         with output_path.open("w", encoding="utf-8", newline="") as output:
             writer = csv.writer(output)
             writer.writerow(["instance_id", "label"])
