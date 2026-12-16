@@ -4,7 +4,7 @@ Results from combined\_dev/scores.json
 
 ## Notes
 
-Here, the original prediction functions based on word deletions and hyponyms were combined to allow for word deletion and hypernym substitution in the same pair.
+This stage combines deletion and hypernym substitution. It matches every target token in order, allowing source tokens to be skipped or matched to a more general WordNet term. For example, “wet dog” entails “animal” by skipping “wet” and matching “dog” to “animal.”
 
 Precision for backwards and forwards entailment seems pretty decent for a baseline. However, the prediction function never seems to classify anything as equivalent. Also the model has low recall for the forward/backwards (and equivalence) entailments, causing it to predict negative_other almost every time.
 

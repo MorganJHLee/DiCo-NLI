@@ -4,7 +4,7 @@ Results from combined\_multiword\_dev/scores.json
 
 ## Notes
 
-<!-- Add your notes here. -->
+The matcher can now treat two or three consecutive words as one term when WordNet lists the expression, such as “ice cream.” It considers both the expression and its individual words when looking for an ordered match.
 
 ## Scores
 

@@ -4,7 +4,7 @@ Results from combined\_synonyms\_dev/scores.json
 
 ## Notes
 
-Here,  combined_baseline_dev was altered so that words can also match if they are part of the same synset (i.e., they are synonyms). This makes it possible to match phrases like "a photograph" to "a picture".
+Two words can now match in either direction when WordNet lists both spellings in the same synset. This allows “a photograph” and “a picture” to match as equivalent.
 
 ## Scores
 

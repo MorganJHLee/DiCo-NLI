@@ -4,7 +4,7 @@ Results from word\_deletion\_dev/scores.json
 
 ## Notes
 
-<!-- Add your notes here. -->
+One phrase entails the other if deleting tokens from it yields the other phrase in the same word order. For example, “wet white dog” entails “white dog.” Identical token sequences are classified as equivalent.
 
 ## Scores
 

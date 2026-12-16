@@ -3,7 +3,7 @@
 Results from combined\_plurals\_dev/scores.json
 
 ## Notes
-Here, a step was added to allow for plural forms of words to be matched to their noun base form.
+A source word ending in *-s* can now match a target word that WordNet recognizes as one of its noun base forms. This rule allows “dogs” to entail “dog” in the plural-to-singular direction.
 
 ## Scores
 

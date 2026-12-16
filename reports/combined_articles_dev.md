@@ -4,7 +4,7 @@ Results from combined\_articles\_dev/scores.json
 
 ## Notes
 
-<!-- Add your notes here. -->
+The baseline removes “a,” “an,” and “the” from both phrases before matching, so “a dog” and “the dog” are classified as equivalent. If either phrase is empty after removal, it predicts `NEGATIVE_OTHER`.
 
 ## Scores
 

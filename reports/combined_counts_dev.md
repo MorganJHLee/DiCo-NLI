@@ -4,7 +4,7 @@ Results from combined\_counts\_dev/scores.json
 
 ## Notes
 
-<!-- Add your notes here. -->
+For matching noun phrases with a leading positive count, the rule treats the count as a lower bound. Thus “11 Afghan children” entails “two Afghan children,” and equal counts give equivalence. Modifiers must match, and a count of one allows a singular–plural head match.
 
 ## Scores
 

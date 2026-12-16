@@ -4,7 +4,7 @@ Results from hypernym\_closure\_dev/scores.json
 
 ## Notes
 
-<!-- Add your notes here. -->
+For each source word absent from the target, the baseline follows WordNet’s hypernym links to check whether it can reach a sense of any target word. Every such source word must pass. If there are no unmatched source words, the token sequences must be identical for that direction to pass.
 
 ## Scores
 

@@ -4,7 +4,7 @@ Results from combined\_verbs\_dev/scores.json
 
 ## Notes
 
-<!-- Add your notes here. -->
+Phrases can now be equivalent when corresponding verb forms share a WordNet base form, as in “ran away” and “run away.” The rule compares tokens position by position and guards against treating noun pairs such as “dogs” and “dog” as equivalent.
 
 ## Scores
 

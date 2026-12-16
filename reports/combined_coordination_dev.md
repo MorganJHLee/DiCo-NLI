@@ -4,7 +4,7 @@ Results from combined\_coordination\_dev/scores.json
 
 ## Notes
 
-<!-- Add your notes here. -->
+Two simple noun phrases joined by “and” can now appear in either order. The rule compares the two parts after removing their leading articles, so “a cat and a dog” is equivalent to “a dog and a cat.”
 
 ## Scores
 

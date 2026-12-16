@@ -4,7 +4,7 @@ Results from combined\_progressive\_dev/scores.json
 
 ## Notes
 
-<!-- Add your notes here. -->
+A form of *be* immediately followed by a recognized *-ing* verb is treated as one unit during verb comparison. This allows “is running away” and “runs away” to match as equivalent.
 
 ## Scores
 
