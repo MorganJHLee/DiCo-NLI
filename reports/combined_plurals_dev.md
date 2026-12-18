@@ -3,25 +3,26 @@
 Results from combined\_plurals\_dev/scores.json
 
 ## Notes
-A source word ending in *-s* can now match a target word that WordNet recognizes as one of its noun base forms. This rule allows “dogs” to entail “dog” in the plural-to-singular direction.
+
+A source noun, including an irregular plural such as “children,” can now match a target word that WordNet recognizes as one of its noun base forms. This rule allows “dogs” to entail “dog” in the plural-to-singular direction.
 
 ## Scores
 
 | Metric | Score | Interpretation |
 | --- | ---: | --- |
-| Weighted F1 | 0.462 | Label F1 weighted by gold frequency |
-| SoftCons | 0.419 | Compatible predictions on 116 of 277 reversible pairs |
-| HardCons | 0.375 | Both directions correct on 104 of 277 reversible pairs |
-| Macro F1 | 0.445 | Mean F1 across labels present in the reference |
-| Accuracy | 46.4% | 306 of 660 instances labeled correctly |
+| Weighted F1 | 0.459 | Label F1 weighted by gold frequency |
+| SoftCons | 0.415 | Compatible predictions on 115 of 277 reversible pairs |
+| HardCons | 0.372 | Both directions correct on 103 of 277 reversible pairs |
+| Macro F1 | 0.442 | Mean F1 across labels present in the reference |
+| Accuracy | 46.1% | 304 of 660 instances labeled correctly |
 
 ## Directional consistency
 
 | Pair outcome | Count | Share of reversible pairs |
 | --- | ---: | ---: |
-| Both directions correct | 104 | 37.5% |
+| Both directions correct | 103 | 37.2% |
 | Consistent but incorrect | 12 | 4.3% |
-| Failed reversal | 161 | 58.1% |
+| Failed reversal | 162 | 58.5% |
 | **Total** | 277 | 100% |
 
 ## Results by label
@@ -30,23 +31,23 @@ Support counts gold instances. TP, FP and FN denote true positives, false positi
 
 | Label | Support | Predicted | TP | FP | FN | Precision | Recall | F1 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Forward | 190 | 115 | 99 | 16 | 91 | 0.861 | 0.521 | 0.649 |
-| Backward | 190 | 115 | 99 | 16 | 91 | 0.861 | 0.521 | 0.649 |
+| Forward | 190 | 114 | 98 | 16 | 92 | 0.860 | 0.516 | 0.645 |
+| Backward | 190 | 114 | 98 | 16 | 92 | 0.860 | 0.516 | 0.645 |
 | Equivalent | 174 | 10 | 10 | 0 | 164 | 1.000 | 0.057 | 0.109 |
-| Negative / other | 106 | 420 | 98 | 322 | 8 | 0.233 | 0.925 | 0.373 |
+| Negative / other | 106 | 422 | 98 | 324 | 8 | 0.232 | 0.925 | 0.371 |
 
 ## Confusion matrix
 
 | Gold ↓ / Predicted → | Forward | Backward | Equivalent | Negative / other |
 | --- | ---: | ---: | ---: | ---: |
-| Forward | 99 | 2 | 0 | 89 |
-| Backward | 2 | 99 | 0 | 89 |
+| Forward | 98 | 2 | 0 | 90 |
+| Backward | 2 | 98 | 0 | 90 |
 | Equivalent | 10 | 10 | 10 | 144 |
 | Negative / other | 4 | 4 | 0 | 98 |
 
 ## Pair errors
 
-The scorer recorded details for **50 of 173** incorrectly classified pairs.
+The scorer recorded details for **50 of 174** incorrectly classified pairs.
 
 Phrase text comes from dico\_nli\_dev\_track1\_reference.csv.
 

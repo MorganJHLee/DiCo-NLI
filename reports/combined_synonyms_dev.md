@@ -10,19 +10,19 @@ Two words can now match in either direction when WordNet lists both spellings in
 
 | Metric | Score | Interpretation |
 | --- | ---: | --- |
-| Weighted F1 | 0.432 | Label F1 weighted by gold frequency |
-| SoftCons | 0.379 | Compatible predictions on 105 of 277 reversible pairs |
-| HardCons | 0.336 | Both directions correct on 93 of 277 reversible pairs |
-| Macro F1 | 0.417 | Mean F1 across labels present in the reference |
-| Accuracy | 43.2% | 285 of 660 instances labeled correctly |
+| Weighted F1 | 0.429 | Label F1 weighted by gold frequency |
+| SoftCons | 0.375 | Compatible predictions on 104 of 277 reversible pairs |
+| HardCons | 0.332 | Both directions correct on 92 of 277 reversible pairs |
+| Macro F1 | 0.414 | Mean F1 across labels present in the reference |
+| Accuracy | 42.9% | 283 of 660 instances labeled correctly |
 
 ## Directional consistency
 
 | Pair outcome | Count | Share of reversible pairs |
 | --- | ---: | ---: |
-| Both directions correct | 93 | 33.6% |
+| Both directions correct | 92 | 33.2% |
 | Consistent but incorrect | 12 | 4.3% |
-| Failed reversal | 172 | 62.1% |
+| Failed reversal | 173 | 62.5% |
 | **Total** | 277 | 100% |
 
 ## Results by label
@@ -31,23 +31,23 @@ Support counts gold instances. TP, FP and FN denote true positives, false positi
 
 | Label | Support | Predicted | TP | FP | FN | Precision | Recall | F1 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Forward | 190 | 104 | 88 | 16 | 102 | 0.846 | 0.463 | 0.599 |
-| Backward | 190 | 103 | 88 | 15 | 102 | 0.854 | 0.463 | 0.601 |
+| Forward | 190 | 103 | 87 | 16 | 103 | 0.845 | 0.458 | 0.594 |
+| Backward | 190 | 102 | 87 | 15 | 103 | 0.853 | 0.458 | 0.596 |
 | Equivalent | 174 | 10 | 10 | 0 | 164 | 1.000 | 0.057 | 0.109 |
-| Negative / other | 106 | 443 | 99 | 344 | 7 | 0.223 | 0.934 | 0.361 |
+| Negative / other | 106 | 445 | 99 | 346 | 7 | 0.222 | 0.934 | 0.359 |
 
 ## Confusion matrix
 
 | Gold ↓ / Predicted → | Forward | Backward | Equivalent | Negative / other |
 | --- | ---: | ---: | ---: | ---: |
-| Forward | 88 | 2 | 0 | 100 |
-| Backward | 2 | 88 | 0 | 100 |
+| Forward | 87 | 2 | 0 | 101 |
+| Backward | 2 | 87 | 0 | 101 |
 | Equivalent | 10 | 10 | 10 | 144 |
 | Negative / other | 4 | 3 | 0 | 99 |
 
 ## Pair errors
 
-The scorer recorded details for **50 of 184** incorrectly classified pairs.
+The scorer recorded details for **50 of 185** incorrectly classified pairs.
 
 Phrase text comes from dico\_nli\_dev\_track1\_reference.csv.
 
