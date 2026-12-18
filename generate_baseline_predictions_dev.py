@@ -14,19 +14,16 @@ def main():
     with dev_path.open(encoding="utf-8", newline="") as source:
         rows = list(csv.DictReader(source))
 
-    for filename, predict in (
-        ("word_deletion_dev.csv", word_deletion.predict),
-        ("hypernym_closure_dev.csv", hypernym_closure.predict),
-        ("combined_dev.csv", partial(combined.predict, stage="original")),
-        ("combined_synonyms_dev.csv", partial(combined.predict, stage="synonyms")),
-        ("combined_plurals_dev.csv", partial(combined.predict, stage="plurals")),
-        ("combined_multiword_dev.csv", partial(combined.predict, stage="multiword")),
-        ("combined_articles_dev.csv", partial(combined.predict, stage="articles")),
-        ("combined_verbs_dev.csv", partial(combined.predict, stage="verbs")),
-        ("combined_progressive_dev.csv", partial(combined.predict, stage="progressive")),
-        ("combined_coordination_dev.csv", partial(combined.predict, stage="coordination")),
-        ("combined_counts_dev.csv", partial(combined.predict, stage="counts")),
-    ):
+    predictors = {
+        "word_deletion_dev.csv": word_deletion.predict,
+        "hypernym_closure_dev.csv": partial(hypernym_closure.predict, legacy=True),
+        "hypernym_substitution_dev.csv": hypernym_closure.predict,
+    }
+    for stage in combined.STAGES:
+        filename = "combined_dev.csv" if stage == "original" else f"combined_{stage}_dev.csv"
+        predictors[filename] = partial(combined.predict, stage=stage)
+
+    for filename, predict in predictors.items():
         predictions = [(row["instance_id"], predict(row["text1"], row["text2"])) for row in rows]
         output_path = output_dir / filename
         with output_path.open("w", encoding="utf-8", newline="") as output:
